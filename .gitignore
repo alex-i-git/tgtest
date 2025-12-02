@@ -1,0 +1,4 @@
+.venv/
+channel_messages*
+config.cfg
+session_name*
